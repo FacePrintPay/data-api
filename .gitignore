@@ -41,4 +41,8 @@ nb-configuration.xml
 !/docker-compose/.env
 
 # NoSQLBench
-logs/
+logs/.vercel
+node_modules/
+*.bak
+*.log
+__pycache__/
